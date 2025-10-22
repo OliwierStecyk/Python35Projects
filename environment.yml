@@ -1,0 +1,13 @@
+name: python35projects
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pillow
+  - numpy
+  - pandas
+  - pip
+  - pip:
+    - matplotlib
+    - pygame
+    - sys
